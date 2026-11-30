@@ -1,0 +1,31 @@
+# Python environments and generated data
+.venv/
+raw_data/
+exports/
+exports_textured/
+reconstruction/
+reconstruction_batch_clean/
+processed_data/
+overnight_batch_logs/
+derived/
+work/
+
+# Internal working files
+AGENTS.md
+PROGRESS.md
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large models hosted on Hugging Face
+web_viewer/public/models/
+
+# Node and build output
+web_viewer/node_modules/
+web_viewer/dist/
+web_viewer/test-artifacts/
+web_viewer/test-results/
+web_viewer/playwright-report/
